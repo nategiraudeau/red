@@ -1,0 +1,19 @@
+{
+  "name": "red-overlay",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun build.ts --serve",
+    "build": "bun run --bun tsc --noEmit && bun build.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "sass": "^1.104.1",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "bun": ">=1.3.11"
+  },
+  "packageManager": "bun@1.3.11"
+}
