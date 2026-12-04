@@ -16,9 +16,12 @@ no dock icon or account
 
 built with objective-c, react, typescript, and bun
 
-| [Watch the tint toggle](docs/footage/tint-toggle.mp4?raw=true) | [Watch the curve editor](docs/footage/curve-editor.mp4?raw=true) |
-| :---: | :---: |
-| [![MacBook display with red tint enabled](docs/footage/tint-toggle.jpg)](docs/footage/tint-toggle.mp4?raw=true) | [![Red’s tint schedule and curve editor on a MacBook](docs/footage/curve-editor.jpg)](docs/footage/curve-editor.mp4?raw=true) |
+<table>
+  <tr>
+    <td width="50%"><img src="docs/footage/tint-toggle.gif" alt="Red tint sweeps across a MacBook display and then clears"></td>
+    <td width="50%"><img src="docs/footage/curve-editor.gif" alt="Red’s tint schedule and curve editor as the tint sweeps in"></td>
+  </tr>
+</table>
 
 ## quick start
 
